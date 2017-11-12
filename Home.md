@@ -1,0 +1,2 @@
+Welcome to the test wiki!
+Bla bla bla.
